@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magnus Treu — Official Links</title>
+  <meta name="description" content="Magnus Treu — businessman, online entrepreneur and mindset motivator. All my official links in one place." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (free CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    /* ============ THEME VARIABLES ============ */
+    :root {
+      --gold:        #d4af37;
+      --gold-light:  #f7e08a;
+      --gold-deep:   #8a6d1f;
+      --bg:          #000000;
+      --card:        #0e0e0e;
+      --text:        #eaeaea;
+      --muted:       #a3a3a3;
+      --radius:      16px;
+    }
+
+    /* ============ BASE ============ */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 48px 20px 56px;
+      overflow-x: hidden;
+      position: relative;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Ambient golden glow background */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% -15%, rgba(212,175,55,.22), transparent 55%),
+        radial-gradient(circle at 8% 105%, rgba(212,175,55,.10), transparent 45%),
+        radial-gradient(circle at 95% 92%, rgba(212,175,55,.08), transparent 45%);
+    }
+
+    /* ============ LAYOUT ============ */
+    .wrap {
+      width: 100%;
+      max-width: 460px;
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    /* ============ AVATAR ============ */
+    .avatar {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 22px;
+      border-radius: 50%;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      font-family: 'Cinzel', serif;
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      color: #0a0a0a;
+      background: linear-gradient(145deg, #f7e08a 0%, #d4af37 45%, #9c7c22 100%);
+      box-shadow:
+        0 0 0 3px rgba(212,175,55,.22),
+        0 0 42px rgba(212,175,55,.35);
+      position: relative;
+      animation: popIn .8s cubic-bezier(.2,.8,.3,1) both;
+    }
+
+    .avatar img{
+      height: 100%;
+      width: 100%;
+    }
+
+    /* Pulsing golden ring */
+    .avatar::after {
+      content: "";
+      position: absolute;
+      inset: -10px;
+      border-radius: 50%;
+      border: 1px solid rgba(212,175,55,.45);
+      animation: pulseRing 3s ease-out infinite;
+    }
+
+    /* ============ NAME & TAGLINE ============ */
+    .name {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.55rem, 7vw, 2.1rem);
+      font-weight: 700;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      line-height: 1.2;
+      background: linear-gradient(180deg, #fff6cf 0%, #e8c86a 45%, #b8901f 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-size: .68rem;
+      font-weight: 600;
+      letter-spacing: .34em;
+      text-transform: uppercase;
+      color: var(--gold);
+      opacity: .9;
+      margin-bottom: 22px;
+    }
+
+    /* ============ DIVIDER ============ */
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 0 auto 22px;
+      max-width: 210px;
+      color: var(--gold);
+      font-size: .55rem;
+    }
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212,175,55,.65), transparent);
+    }
+
+    /* ============ BIO ============ */
+    .bio {
+      font-size: .93rem;
+      line-height: 1.8;
+      color: var(--muted);
+      margin-bottom: 30px;
+      padding: 0 4px;
+    }
+    .bio strong {
+      color: #e6c866;
+      font-weight: 600;
+    }
+
+    /* ============ LINK BUTTONS ============ */
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 34px;
+    }
+
+    .link-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 18px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      color: #f2f2f2;
+      background: linear-gradient(135deg, #101010 0%, #161616 55%, #0b0b0b 100%);
+      border: 1px solid rgba(212,175,55,.32);
+      box-shadow: 0 4px 18px rgba(0,0,0,.55);
+      overflow: hidden;
+      transition: transform .3s ease, box-shadow .3s ease,
+                  border-color .3s ease, background .3s ease;
+    }
+
+    /* Shine sweep on hover */
+    .link-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -130%;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(100deg, transparent, rgba(255,255,255,.13), transparent);
+      transform: skewX(-20deg);
+      transition: left .65s ease;
+    }
+    .link-card:hover::before { left: 140%; }
+
+    .link-card:hover,
+    .link-card:focus-visible {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      box-shadow: 0 12px 32px rgba(212,175,55,.22);
+      outline: none;
+    }
+    .link-card:active { transform: translateY(-1px) scale(.995); }
+
+    .link-icon {
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      color: var(--gold);
+      background: rgba(212,175,55,.10);
+      border: 1px solid rgba(212,175,55,.28);
+      transition: all .3s ease;
+    }
+    .link-card:hover .link-icon {
+      background: linear-gradient(145deg, #f7e08a, #d4af37);
+      color: #0a0a0a;
+      border-color: var(--gold);
+      box-shadow: 0 0 18px rgba(212,175,55,.45);
+    }
+
+    .link-text {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      text-align: left;
+      min-width: 0;
+    }
+    .link-title {
+      font-size: .9rem;
+      font-weight: 600;
+      letter-spacing: .02em;
+      color: #f4f4f4;
+    }
+    .link-sub {
+      font-size: .71rem;
+      font-weight: 500;
+      letter-spacing: .04em;
+      color: #8d8d8d;
+      transition: color .3s ease;
+    }
+    .link-card:hover .link-sub { color: #c9b26a; }
+
+    .link-arrow {
+      font-size: .78rem;
+      color: rgba(212,175,55,.5);
+      transition: all .3s ease;
+    }
+    .link-card:hover .link-arrow {
+      color: var(--gold);
+      transform: translateX(4px);
+    }
+
+    /* ============ SOCIAL ICONS ============ */
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .social {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 1.05rem;
+      color: var(--gold);
+      text-decoration: none;
+      border: 1px solid rgba(212,175,55,.35);
+      background: rgba(212,175,55,.05);
+      transition: all .3s ease;
+    }
+    .social:hover,
+    .social:focus-visible {
+      background: linear-gradient(145deg, #f7e08a, #d4af37);
+      color: #0a0a0a;
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(212,175,55,.35);
+      outline: none;
+    }
+
+    /* ============ FOOTER ============ */
+    .footer {
+      font-size: .68rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: #5f5f5f;
+    }
+    .footer span { color: rgba(212,175,55,.75); }
+
+    /* ============ ANIMATIONS ============ */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(.85); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+    @keyframes pulseRing {
+      0%   { transform: scale(1);    opacity: .7; }
+      70%  { transform: scale(1.22); opacity: 0;  }
+      100% { transform: scale(1.22); opacity: 0;  }
+    }
+
+    .fade { animation: fadeUp .7s ease both; }
+    .d1 { animation-delay: .10s; }
+    .d2 { animation-delay: .18s; }
+    .d3 { animation-delay: .26s; }
+    .d4 { animation-delay: .34s; }
+    .d5 { animation-delay: .42s; }
+    .d6 { animation-delay: .50s; }
+    .d7 { animation-delay: .58s; }
+    .d8 { animation-delay: .66s; }
+
+    /* ============ RESPONSIVE TWEAKS ============ */
+    @media (max-width: 400px) {
+      body { padding: 34px 16px 44px; }
+      .avatar { width: 96px; height: 96px; font-size: 1.8rem; }
+      .link-card { padding: 13px 14px; gap: 12px; }
+      .link-icon { flex-basis: 38px; width: 38px; height: 38px; font-size: .92rem; }
+      .link-title { font-size: .84rem; }
+      .link-sub { font-size: .67rem; }
+      .social { width: 46px; height: 46px; font-size: .95rem; }
+    }
+
+    /* Accessibility: respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+
+    <!-- ===== AVATAR (swap "MT" for an <img> if you have a photo) ===== -->
+    <div class="avatar fade" aria-hidden="true">
+      <img src="/Magnus Treu.png" alt="Magnus Treu">
+    </div>
+
+    <!-- ===== NAME & TAGLINE ===== -->
+    <h1 class="name fade d1">Magnus Treu</h1>
+    <p class="tagline fade d1">Business &nbsp;•&nbsp; Wealth &nbsp;•&nbsp; Mindset</p>
+
+    <div class="divider fade d2"><i class="fa-solid fa-diamond"></i></div>
+
+    <!-- ===== BIO ===== -->
+    <p class="bio fade d2">
+      Magnus Treu is a businessman and online entrepreneur who turned discipline
+      and a relentless mindset into <strong>digital income streams that work around
+      the clock</strong>. His mission is simple: to prove that with the right strategy,
+      anyone can build freedom on their own terms. Here you'll find the tools,
+      products and motivation to turn ambition into action — and action into income.
+    </p>
+
+    <!-- ===== LINK BUTTONS (4) ===== -->
+    <nav class="links" aria-label="Main links">
+
+      <!-- 1. Motivation Book on Amazon -->
+      <a class="link-card fade d3"
+         href="#" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon"><i class="fa-solid fa-book-open"></i></span>
+        <span class="link-text">
+          <span class="link-title">Motivation Book</span>
+          <span class="link-sub">Get it on Amazon</span>
+        </span>
+        <i class="fa-solid fa-arrow-right link-arrow" aria-hidden="true"></i>
+      </a>
+
+      <!-- 2. Make Money Online -->
+      <a class="link-card fade d4"
+         href="#" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon"><i class="fa-solid fa-chart-line"></i></span>
+        <span class="link-text">
+          <span class="link-title">Make Money Online</span>
+          <span class="link-sub">Start building your income today</span>
+        </span>
+        <i class="fa-solid fa-arrow-right link-arrow" aria-hidden="true"></i>
+      </a>
+
+      <!-- 3. Digistore Product #1 -->
+      <a class="link-card fade d5"
+         href="#" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon"><i class="fa-solid fa-rocket"></i></span>
+        <span class="link-text">
+          <span class="link-title">Digital Income Blueprint</span>
+          <span class="link-sub">Featured product on Digistore24</span>
+        </span>
+        <i class="fa-solid fa-arrow-right link-arrow" aria-hidden="true"></i>
+      </a>
+
+      <!-- 4. Digistore Product #2 -->
+      <a class="link-card fade d6"
+         href="#" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon"><i class="fa-solid fa-gem"></i></span>
+        <span class="link-text">
+          <span class="link-title">Wealth Mindset Toolkit</span>
+          <span class="link-sub">Premium course on Digistore24</span>
+        </span>
+        <i class="fa-solid fa-arrow-right link-arrow" aria-hidden="true"></i>
+      </a>
+
+    </nav>
+
+    <!-- ===== SOCIAL LINKS ===== -->
+    <div class="socials fade d7">
+      <a class="social" href="https://www.facebook.com/MagnusTreu/" target="_blank" rel="noopener noreferrer"
+         aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+
+      <a class="social" href="https://magnustreu.com" target="_blank" rel="noopener noreferrer"
+         aria-label="Website">
+        <i class="fa-solid fa-globe"></i>
+      </a>
+
+      <a class="social" href="https://www.linkedin.com/in/MagnusTreu/" target="_blank" rel="noopener noreferrer"
+         aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <p class="footer fade d8">
+      &copy; <span>Magnus Treu</span> — All Rights Reserved
+    </p>
+
+  </main>
+</body>
+</html>
